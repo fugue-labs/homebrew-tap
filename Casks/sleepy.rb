@@ -1,25 +1,25 @@
 # Generated from the Sleepy release checksums (checksums.txt).
 cask "sleepy" do
-  version "0.8.10"
+  version "0.8.13"
 
   on_macos do
     on_intel do
-      sha256 "1351e5a7cffe8fb201cb230549d790c7e1df26c5ac2bca4ff507cb3a9490bbfd"
+      sha256 "2838346258281f4261cfa542b23900443a07826ab2b64142a55d77d764be098e"
       url "https://github.com/fugue-labs/sleepy-releases/releases/download/v#{version}/sleepy_#{version}_Darwin_x86_64.tar.gz"
     end
     on_arm do
-      sha256 "dd4d1183bec911fda78bb35681a0b6b0554dbc6d92f0669a9859009c06d3a1b0"
+      sha256 "3ed3b7401813f52876977429199c13289714a5fba312b7a329a193e70d95dd7a"
       url "https://github.com/fugue-labs/sleepy-releases/releases/download/v#{version}/sleepy_#{version}_Darwin_arm64.tar.gz"
     end
   end
 
   on_linux do
     on_intel do
-      sha256 "af4e766696e9abac96bcbd187b26c697ae8d9af3cb28f5f11b6716aa9a5d72b4"
+      sha256 "a7c4935fba1d36713f25593e87a935c7de6688cd33296048588938eae3e84b32"
       url "https://github.com/fugue-labs/sleepy-releases/releases/download/v#{version}/sleepy_#{version}_Linux_x86_64.tar.gz"
     end
     on_arm do
-      sha256 "62a7c742eb5e7a7380c22310084d4ce338acfcde7d33c69d5e08cc9200b9a6e3"
+      sha256 "8f0ed54d04af0cb55e326e8b63f165b4365cf2fe615192fb71f89609e14661b4"
       url "https://github.com/fugue-labs/sleepy-releases/releases/download/v#{version}/sleepy_#{version}_Linux_arm64.tar.gz"
     end
   end
